@@ -1,113 +1,70 @@
-# algo-interview-prep
+# Google Interview Prep
 
-A structured collection of algorithm and data structure questions written for technical interview preparation — specifically targeting FAANG-level interviews (Google, Meta, Amazon, etc.).
+Open-source interview preparation working through two definitive books cover to cover. Every problem solved, every chapter studied, all in public.
 
-Every question includes a language-agnostic pseudocode solution with full complexity analysis, plus clean implementations in Python, TypeScript, and C++.
-
----
-
-## Philosophy
-
-> Understand the pattern. Not just the answer.
-
-Google interviews test your ability to **reason** about problems — to recognize what class of algorithm applies, articulate trade-offs, and communicate complexity clearly. This repo is organized to build that muscle.
+**Why open?** Any hiring manager, recruiter, or CTO can see the depth of effort. This isn't a collection of memorized answers — it's a record of genuine problem-solving practice.
 
 ---
 
-## Structure
+## Two Pillars
 
-```
-questions/
-├── arrays-and-strings/
-├── linked-lists/
-├── trees-and-graphs/
-├── dynamic-programming/
-├── sorting-and-searching/
-├── recursion-and-backtracking/
-└── system-design/
-```
+### [Cracking the Coding Interview](./cracking-the-coding-interview/)
+All 17 chapters, every question worked through with clean Python solutions, complexity analysis, and documented thought process.
 
-Each question folder contains:
-
-| File | Purpose |
-|------|---------|
-| `README.md` | Problem statement, constraints, examples, hints |
-| `solution.pseudo` | Language-agnostic pseudocode + complexity analysis |
-| `solution.py` | Python implementation |
-| `solution.ts` | TypeScript implementation |
-| `solution.cpp` | C++ implementation |
+### [Cracking the PM Interview](./cracking-the-pm-interview/)
+All 14 chapters with notes, frameworks, and practice answers showing structured thinking.
 
 ---
 
-## Difficulty Scale
+## Companion Repo
 
-| Label | Description |
-|-------|-------------|
-| 🟢 Easy | Warm-up. Tests fundamentals. |
-| 🟡 Medium | Core interview territory. Pattern recognition required. |
-| 🔴 Hard | Optimized solutions, multi-step reasoning, or obscure edge cases. |
+**[bijanp24/algos](https://github.com/bijanp24/algos)** — Pure algorithm reference with questions, I/O specs, complexity analysis, and pseudocode-first solutions.
 
 ---
 
-## Question Index
+## Progress
 
-### Arrays & Strings
-> _coming soon_
+### Cracking the Coding Interview
 
-### Linked Lists
-> _coming soon_
+| # | Chapter | Status |
+|---|---------|--------|
+| 01 | Arrays and Strings | Not started |
+| 02 | Linked Lists | Not started |
+| 03 | Stacks and Queues | Not started |
+| 04 | Trees and Graphs | Not started |
+| 05 | Bit Manipulation | Not started |
+| 06 | Math and Logic Puzzles | Not started |
+| 07 | Object-Oriented Design | Not started |
+| 08 | Recursion and Dynamic Programming | Not started |
+| 09 | System Design and Scalability | Not started |
+| 10 | Sorting and Searching | Not started |
+| 11 | Testing | Not started |
+| 12 | C and C++ | Not started |
+| 13 | Java | Not started |
+| 14 | Databases | Not started |
+| 15 | Threads and Locks | Not started |
+| 16 | Moderate Problems | Not started |
+| 17 | Hard Problems | Not started |
 
-### Trees & Graphs
-> _coming soon_
+### Cracking the PM Interview
 
-### Dynamic Programming
-> _coming soon_
-
-### Sorting & Searching
-> _coming soon_
-
-### Recursion & Backtracking
-> _coming soon_
-
-### System Design
-> _coming soon_
-
----
-
-## How to Use This Repo
-
-1. Pick a category you want to drill.
-2. Open the question's `README.md` — **read the problem, attempt it yourself first.**
-3. Check `solution.pseudo` for the approach and complexity walkthrough.
-4. Cross-reference with the language implementation of your choice.
-5. Practice explaining the solution out loud as if you're at a whiteboard.
-
----
-
-## Contributing
-
-See [CONTRIBUTING.md](./CONTRIBUTING.md) for the template and standards used when adding new questions.
-
----
-
-## Topics Checklist (Google-Focused)
-
-- [ ] Two Pointers
-- [ ] Sliding Window
-- [ ] Binary Search
-- [ ] Hash Maps / Hash Sets
-- [ ] BFS / DFS
-- [ ] Topological Sort
-- [ ] Union-Find
-- [ ] Heaps / Priority Queues
-- [ ] Tries
-- [ ] Dynamic Programming (1D, 2D, Interval)
-- [ ] Backtracking
-- [ ] Divide & Conquer
-- [ ] Greedy
-- [ ] Bit Manipulation
-- [ ] Segment Trees / Fenwick Trees
+| # | Chapter | Status |
+|---|---------|--------|
+| 01 | The PM Role | Not started |
+| 02 | Companies | Not started |
+| 03 | Getting the Interview | Not started |
+| 04 | Resumes | Not started |
+| 05 | Company Research | Not started |
+| 06 | Define Yourself | Not started |
+| 07 | Behavioral Questions | Not started |
+| 08 | Estimation Questions | Not started |
+| 09 | Product Questions | Not started |
+| 10 | Case Questions | Not started |
+| 11 | Coding Questions | Not started |
+| 12 | Technical Questions | Not started |
+| 13 | Design Questions | Not started |
+| 14 | Putting It All Together | Not started |
 
 ---
 
-_Built for Google interview prep. Powered by pseudocode-first thinking._
+_Built in the open. Powered by discipline._
